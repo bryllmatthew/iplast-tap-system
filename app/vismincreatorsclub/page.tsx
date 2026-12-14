@@ -13,7 +13,7 @@ export default async function VisMinCreatorsClubPage() {
   const events = await listEvents();
   const featured = events.find((event) => isEventRegistrationOpen(event));
   const visibleEvents = events.slice(0, 3);
-  const communityUrl = appUrl("/vismincreatorsclub/community");
+  const communityUrl = appUrl("/iplastcreatorsclub/community");
   const communityQrImage = await QRCode.toDataURL(communityUrl, { margin: 1, width: 420 });
 
   return (
@@ -25,7 +25,7 @@ export default async function VisMinCreatorsClubPage() {
           <div className="max-w-3xl space-y-5">
             <div className="inline-flex items-center gap-2 rounded-full border border-cyan-200 bg-cyan-50 px-3 py-1 text-sm font-bold text-cyan-800">
               <Sparkles className="size-4" />
-              VisMin Creators Club
+              iPlast Creators Club
             </div>
             <h1 className="text-4xl font-black tracking-normal text-ink sm:text-6xl">
               Meet sellers. Get verified. Claim samples with your event QR.
@@ -43,16 +43,16 @@ export default async function VisMinCreatorsClubPage() {
               <Link className="tap-button tap-button-secondary" href="/events">
                 Check All Events
               </Link>
-              <Link className="tap-button tap-button-secondary" href="/vismincreatorsclub/community">
+              <Link className="tap-button tap-button-secondary" href="/iplastcreatorsclub/community">
                 Join Creator Community
               </Link>
             </div>
 
           <div className="tap-card flex max-w-xl flex-col gap-4 p-5 sm:flex-row sm:items-center">
-            <img className="size-40 rounded-lg border border-slate-200 bg-white p-2" src={communityQrImage} alt="QR code to join the VisMin Creators Club community" />
+            <img className="size-40 rounded-lg border border-slate-200 bg-white p-2" src={communityQrImage} alt="QR code to join the iPlast Creators Club community" />
             <div>
               <p className="text-sm font-black uppercase text-cyan-700">Join the community</p>
-              <h2 className="mt-1 text-xl font-black text-ink">Scan to join VisMin Creators Club</h2>
+              <h2 className="mt-1 text-xl font-black text-ink">Scan to join iPlast Creators Club</h2>
               <p className="mt-2 text-sm leading-6 text-slate-600">Scan this QR code to open the community signup form.</p>
             </div>
           </div>

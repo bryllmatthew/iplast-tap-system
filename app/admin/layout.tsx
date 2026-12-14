@@ -18,7 +18,7 @@ const mobileLinks = [
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   await requireAuth("admin");
-  const publicUrl = appUrl("/vismincreatorsclub/");
+  const publicUrl = appUrl("/iplastcreatorsclub/");
 
   return (
     <main className="tap-app-shell space-y-5 pb-24 pt-4 lg:py-6">

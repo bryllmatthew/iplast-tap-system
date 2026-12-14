@@ -13,7 +13,7 @@ export default async function AdminCommunityPage({
 }) {
   const settings = await getCommunitySettings();
   const query = await searchParams;
-  const communityUrl = appUrl("/vismincreatorsclub/community");
+  const communityUrl = appUrl("/iplastcreatorsclub/community");
   const communityQrImage = await QRCode.toDataURL(communityUrl, { margin: 1, width: 420 });
 
   return (
@@ -21,8 +21,8 @@ export default async function AdminCommunityPage({
       <div className="tap-card p-5">
         <p className="text-sm font-black uppercase text-cyan-700">Creator Community</p>
         <h1 className="mt-2 text-3xl font-black text-ink">Community signup settings</h1>
-        <p className="mt-2 text-slate-600">Configure the public page where creators can join the VisMin Creators Club without attending an event.</p>
-        <Link className="mt-4 inline-flex text-sm font-bold text-cyan-700 underline" href="/vismincreatorsclub/community" target="_blank" rel="noreferrer">
+        <p className="mt-2 text-slate-600">Configure the public page where creators can join the iPlast Creators Club without attending an event.</p>
+        <Link className="mt-4 inline-flex text-sm font-bold text-cyan-700 underline" href="/iplastcreatorsclub/community" target="_blank" rel="noreferrer">
           View public community page
         </Link>
         {query.message ? <div className={`mt-4 rounded-lg border p-3 text-sm font-bold ${query.result === "success" ? "border-green-200 bg-green-50 text-green-700" : "border-red-200 bg-red-50 text-red-700"}`}>{query.message}</div> : null}

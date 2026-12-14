@@ -16,7 +16,7 @@ export default async function CreatorCommunityPage({
   return (
     <main className="tap-shell grid gap-6 py-8 lg:grid-cols-[0.85fr_1.15fr]">
       <section className="tap-card h-max p-6">
-        <Link className="text-sm font-bold text-cyan-700" href="/vismincreatorsclub">Back to VisMin Creators Club</Link>
+        <Link className="text-sm font-bold text-cyan-700" href="/iplastcreatorsclub">Back to iPlast Creators Club</Link>
         <p className="mt-6 text-sm font-black uppercase text-cyan-700">Creator Community</p>
         <h1 className="mt-2 text-4xl font-black text-ink">{settings.headline}</h1>
         <p className="mt-4 whitespace-pre-wrap text-base leading-7 text-slate-600">{settings.description}</p>

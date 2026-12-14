@@ -238,7 +238,7 @@ export async function createEventAction(formData: FormData) {
   }
 
   revalidatePath("/");
-  revalidatePath("/vismincreatorsclub");
+  revalidatePath("/iplastcreatorsclub");
   revalidatePath("/events");
   revalidatePath("/admin/events");
   redirect(`/admin/events/${result.event.id}`);
@@ -266,7 +266,7 @@ export async function updateEventBannerAction(formData: FormData) {
   });
 
   revalidatePath("/");
-  revalidatePath("/vismincreatorsclub");
+  revalidatePath("/iplastcreatorsclub");
   revalidatePath("/events");
   if (result.event) {
     revalidatePath(`/events/${result.event.event_slug}`);
@@ -289,7 +289,7 @@ export async function updateEventScheduleAction(formData: FormData) {
 
   revalidatePath("/");
   revalidatePath("/landing");
-  revalidatePath("/vismincreatorsclub");
+  revalidatePath("/iplastcreatorsclub");
   revalidatePath("/events");
   revalidatePath("/admin");
   revalidatePath("/admin/events");
@@ -331,7 +331,7 @@ export async function deleteEventAction(formData: FormData) {
 
   revalidatePath("/");
   revalidatePath("/landing");
-  revalidatePath("/vismincreatorsclub");
+  revalidatePath("/iplastcreatorsclub");
   revalidatePath("/events");
   revalidatePath("/admin");
   revalidatePath("/admin/events");
@@ -440,13 +440,13 @@ export async function saveCommunitySettingsAction(formData: FormData) {
   if (qr instanceof File && qr.size > 0) qrImageUrl = await savePublicUpload(qr);
   const result = await saveCommunitySettings(formData, user.id, qrImageUrl);
   revalidatePath("/admin/community");
-  revalidatePath("/vismincreatorsclub/community");
+  revalidatePath("/iplastcreatorsclub/community");
   redirect(`/admin/community?message=${encodeURIComponent(result.message)}&result=${result.ok ? "success" : "error"}`);
 }
 
 export async function joinCreatorCommunityAction(formData: FormData) {
   const result = await joinCreatorCommunity(formData);
-  redirect(`/vismincreatorsclub/community?message=${encodeURIComponent(result.message)}&result=${result.ok ? "success" : "error"}`);
+  redirect(`/iplastcreatorsclub/community?message=${encodeURIComponent(result.message)}&result=${result.ok ? "success" : "error"}`);
 }
 
 export async function deleteSellerAction(formData: FormData) {

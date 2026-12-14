@@ -4,7 +4,7 @@ import { PublicHeader } from "@/components/PublicHeader";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "VisMin Creators Club",
+  title: "iPlast Creators Club",
   description: "Creator registration, onsite check-in, QR validation, and sample redemption for VisMin creator events."
 };
 

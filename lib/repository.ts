@@ -337,8 +337,8 @@ function communitySettingsFromRow(row: Record<string, unknown>): CreatorCommunit
   return {
     id: String(row.id),
     organization_id: String(row.organization_id),
-    community_name: String(row.community_name || "VisMin Creators Club"),
-    headline: String(row.headline || "Join the VisMin Creators Club community"),
+    community_name: String(row.community_name || "iPlast Creators Club"),
+    headline: String(row.headline || "Join the iPlast Creators Club community"),
     description: String(row.description || ""),
     viber_community_link: row.viber_community_link ? String(row.viber_community_link) : undefined,
     viber_qr_image_url: row.viber_qr_image_url ? String(row.viber_qr_image_url) : undefined,
@@ -2908,8 +2908,8 @@ export async function getCommunitySettings() {
   return {
     id: "community-demo",
     organization_id: defaultOrganizationId,
-    community_name: "VisMin Creators Club",
-    headline: "Join the VisMin Creators Club community",
+    community_name: "iPlast Creators Club",
+    headline: "Join the iPlast Creators Club community",
     description: "Join our creator community for campaign opportunities, event invitations, product samples, and creator updates.",
     viber_community_link: undefined,
     viber_qr_image_url: undefined,
@@ -2921,8 +2921,8 @@ export async function getCommunitySettings() {
 export async function saveCommunitySettings(formData: FormData, userId: string, qrImageUrl?: string) {
   const payload = {
     organization_id: defaultOrganizationId,
-    community_name: String(formData.get("community_name") || "VisMin Creators Club").trim(),
-    headline: String(formData.get("headline") || "Join the VisMin Creators Club community").trim(),
+    community_name: String(formData.get("community_name") || "iPlast Creators Club").trim(),
+    headline: String(formData.get("headline") || "Join the iPlast Creators Club community").trim(),
     description: String(formData.get("description") || "").trim(),
     viber_community_link: String(formData.get("viber_community_link") || "").trim() || null,
     ...(qrImageUrl ? { viber_qr_image_url: qrImageUrl } : {}),
@@ -2966,7 +2966,7 @@ export async function joinCreatorCommunity(formData: FormData) {
     mobile,
     shipping_address: shippingAddress,
     follower_count: tiktokFollowers,
-    notes: "Joined VisMin Creators Club community.",
+    notes: "Joined iPlast Creators Club community.",
     community_joined_at: new Date().toISOString(),
     community_joined_via: "public_community_signup",
     updated_at: new Date().toISOString()
@@ -2984,7 +2984,7 @@ export async function joinCreatorCommunity(formData: FormData) {
   } catch (inviteError) {
     console.error("Creator portal invitation failed", inviteError);
   }
-  return { ok: true, message: "Welcome to the VisMin Creators Club community. Check your email for Creator Portal access." };
+  return { ok: true, message: "Welcome to the iPlast Creators Club community. Check your email for Creator Portal access." };
 }
 
 export async function updateCampaignApplicationStatus(applicationId: string, status: CampaignApplication["status"], reviewerId?: string) {

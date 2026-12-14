@@ -24,8 +24,8 @@ export function CommunityQrActions({ image, communityUrl }: CommunityQrActionsPr
     }
 
     await navigator.share({
-      title: "VisMin Creators Club",
-      text: "Join the VisMin Creators Club community.",
+      title: "iPlast Creators Club",
+      text: "Join the iPlast Creators Club community.",
       url: communityUrl
     });
   }
